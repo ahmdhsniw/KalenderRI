@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FFFFFF</color>
+    <color name="text">#1C1B1F</color>
+    <color name="text_muted">#7A757F</color>
+    <color name="accent">#B3261E</color>
+    <color name="today_bg">#EADDFF</color>
+    <color name="libur_bg">#FFDAD6</color>
+    <color name="grid_line">#E7E0EC</color>
+</resources>
